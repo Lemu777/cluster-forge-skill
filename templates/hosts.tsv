@@ -1,0 +1,7 @@
+# alias	host	user	port	key	role
+# role ∈ compute | gpu | mem | storage | prod
+# 示例（复制后改成真实值，key 只写路径，绝不写私钥内容）
+node-gpu-1	10.0.0.11	root	22	~/.ssh/id_ed25519	gpu
+node-cpu-1	10.0.0.12	root	22	~/.ssh/id_ed25519	compute
+node-mem-1	10.0.0.13	root	22	~/.ssh/id_ed25519	mem
+node-store-1	10.0.0.14	root	22	~/.ssh/id_ed25519	storage
